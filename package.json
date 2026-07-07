@@ -1,0 +1,25 @@
+{
+  "name": "@ai-native-solutions/konomi-signer-sdk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sovereign Ed25519 trial signer · imported by every estate product's forge.html · key stays on laptop · MIT · ◊·κ=1 · SPINE + F(S⃗) + κ bands + 6 ops",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": ["src/", "dist/", "README.md", "LICENSE"],
+  "keywords": ["sovereign", "estate", "isa", "konomi", "framework"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/konomi-signer-sdk.git"
+  },
+  "homepage": "https://sjgant80-hub.github.io/konomi-signer-sdk/",
+  "publishConfig": {
+    "access": "public"
+  }
+}
